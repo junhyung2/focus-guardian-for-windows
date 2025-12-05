@@ -1,0 +1,14 @@
+# Focus Guardian for Windows - Dependencies
+# Python 3.10+ required
+
+# GUI Framework
+PySide6>=6.6.0
+
+# Windows-specific (no additional packages needed - using built-in ctypes)
+# The application uses Windows API via ctypes which is included in Python stdlib
+
+# Optional: For building Windows executable
+# pyinstaller>=6.0.0
+
+# Optional: For code signing and distribution
+# pywin32>=306

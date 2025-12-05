@@ -1,0 +1,131 @@
+{
+  "focus": {
+    "default_duration": 45,
+    "break_interval": 15,
+    "pomodoro_mode": false,
+    "strict_mode": false
+  },
+  "notification": {
+    "enabled": true,
+    "position": "top-right",
+    "duration": 5,
+    "sound": true,
+    "messages": [
+      "{n}분만 더 집중해볼까요?",
+      "거의 다 왔어요! {n}분만 더 화이팅!",
+      "지금 전환하시겠어요? 목표까지 {n}분 남았습니다",
+      "집중 중입니다. 정말 창을 전환하시겠습니까?"
+    ]
+  },
+  "categories": [
+    {
+      "id": "coding",
+      "name": "코딩",
+      "type": "work",
+      "apps": [
+        "Code",
+        "devenv",
+        "idea64",
+        "pycharm64",
+        "rider64",
+        "webstorm64",
+        "goland64",
+        "clion64",
+        "datagrip64",
+        "notepad++",
+        "sublime_text",
+        "atom",
+        "vim",
+        "nvim",
+        "WindowsTerminal",
+        "powershell",
+        "cmd"
+      ],
+      "title_patterns": [
+        "Visual Studio Code",
+        "Visual Studio",
+        "IntelliJ IDEA",
+        "PyCharm",
+        "WebStorm",
+        "Rider",
+        "GoLand",
+        "CLion",
+        "DataGrip",
+        "Notepad\\+\\+",
+        "Sublime Text"
+      ]
+    },
+    {
+      "id": "browser_work",
+      "name": "브라우저 (작업)",
+      "type": "work",
+      "apps": ["chrome", "msedge", "firefox", "brave", "opera"],
+      "title_patterns": [
+        "GitHub",
+        "Stack Overflow",
+        "Documentation",
+        "문서",
+        "Microsoft Docs",
+        "MDN Web Docs",
+        "Google Cloud",
+        "AWS Console",
+        "Azure Portal",
+        "localhost",
+        "127\\.0\\.0\\.1"
+      ]
+    },
+    {
+      "id": "office",
+      "name": "오피스",
+      "type": "work",
+      "apps": [
+        "WINWORD",
+        "EXCEL",
+        "POWERPNT",
+        "ONENOTE",
+        "OUTLOOK",
+        "Teams",
+        "Notion"
+      ],
+      "title_patterns": [
+        "Word",
+        "Excel",
+        "PowerPoint",
+        "OneNote",
+        "Outlook",
+        "Microsoft Teams",
+        "Notion"
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "엔터테인먼트",
+      "type": "entertainment",
+      "apps": [
+        "Discord",
+        "Slack",
+        "Telegram",
+        "KakaoTalk",
+        "spotify",
+        "Twitch",
+        "Steam",
+        "EpicGamesLauncher"
+      ],
+      "title_patterns": [
+        "YouTube",
+        "Netflix",
+        "Twitch",
+        "Twitter",
+        "X -",
+        "Facebook",
+        "Instagram",
+        "TikTok",
+        "Reddit",
+        "9GAG",
+        "Imgur",
+        "게임",
+        "Game"
+      ]
+    }
+  ]
+}
